@@ -1,0 +1,3 @@
+[2026-01-23 16:52:03.285073 - errors] WARNING: Expected a List from Wikipedia API, but got: _Map<String, dynamic>. Body: {"error":{"code":"missingparam","info":"The \"search\" parameter must be set.","*":"See https://en.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."},"servedby":"mw-api-ext.eqiad.main-69f79bc7d4-m52tr"} 
+[2026-01-23 16:52:03.287771 - errors] WARNING: null 
+[2026-01-23 16:52:03.287943 - errors] INFO: search: Search for Wikipedia articles. 

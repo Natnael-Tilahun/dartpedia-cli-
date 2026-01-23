@@ -5,10 +5,7 @@ Logger initFileLogger(String name) {
   hierarchicalLoggingEnabled = true;
   final logger = Logger(name);
   final now = DateTime.now();
-
-  final segments = Platform.script.path.split('/');
-  final projectDir = segments.sublist(0, segments.length - 2).join('/');
-  final dir = Directory('$projectDir/logs');
+  final dir = Directory('${Directory.current.path}/logs');
   if (!dir.existsSync()) dir.createSync();
   final logFile = File(
     '${dir.path}/${now.year}_${now.month}_${now.day}_$name.txt',
