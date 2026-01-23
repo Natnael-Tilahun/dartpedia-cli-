@@ -19,7 +19,13 @@ Future<SearchResults> search(String searchTerm) async {
     );
     final http.Response response = await client.get(url);
     if (response.statusCode == 200) {
-      final List<Object?> jsonData = jsonDecode(response.body) as List<Object?>;
+      final Object? jsonData = jsonDecode(response.body);
+      if (jsonData is! List<Object?>) {
+        throw FormatException(
+          'Expected a List from Wikipedia API, but got: ${jsonData.runtimeType}. '
+          'Body: ${response.body}',
+        );
+      }
       return SearchResults.fromJson(jsonData);
     } else {
       throw HttpException(

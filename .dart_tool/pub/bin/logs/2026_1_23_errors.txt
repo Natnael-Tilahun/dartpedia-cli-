@@ -1,0 +1,6 @@
+[2026-01-23 16:44:48.934046 - errors] WARNING: Expected a List from Wikipedia API, but got: _Map<String, dynamic>. Body: {"error":{"code":"missingparam","info":"The \"search\" parameter must be set.","*":"See https://en.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."},"servedby":"mw-api-ext.eqiad.main-69f79bc7d4-bxz7v"} 
+[2026-01-23 16:44:48.939836 - errors] WARNING: null 
+[2026-01-23 16:44:48.940205 - errors] INFO: search: Search for Wikipedia articles. 
+[2026-01-23 16:46:32.559937 - errors] WARNING: Expected a List from Wikipedia API, but got: _Map<String, dynamic>. Body: {"error":{"code":"missingparam","info":"The \"search\" parameter must be set.","*":"See https://en.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."},"servedby":"mw-api-ext.eqiad.main-69f79bc7d4-g9dng"} 
+[2026-01-23 16:46:32.561968 - errors] WARNING: null 
+[2026-01-23 16:46:32.562114 - errors] INFO: search: Search for Wikipedia articles. 
